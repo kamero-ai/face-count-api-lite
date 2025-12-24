@@ -1,0 +1,12 @@
+# DigitalOcean Functions project config
+packages:
+  - name: face-count
+    functions:
+      - name: count
+        runtime: python:3.11
+        main: main
+        web: true
+        timeout: 30000
+        memory: 512
+        environment:
+          OPENCV_LOG_LEVEL: "ERROR"
